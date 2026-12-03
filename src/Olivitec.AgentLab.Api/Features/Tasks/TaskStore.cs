@@ -1,4 +1,4 @@
-namespace Olivitec.AgentLab.Api;
+namespace Olivitec.AgentLab.Api.Features.Tasks;
 
 internal sealed class TaskStore
 {
