@@ -33,3 +33,13 @@ jobs:
 
       - name: Test
         run: dotnet test Olivitec.AgentLab.slnx --configuration Release --no-build
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          package-manager-cache: false
+
+      - name: Run Postman collection
+        timeout-minutes: 5
+        run: bash tests/postman/run.sh
