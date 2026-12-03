@@ -1,6 +1,6 @@
 # Olivitec.AgentLab
 
-Laboratório para aprender desenvolvimento de software com agentes de IA. O primeiro produto será uma API de tarefas em .NET 10, com testes automatizados, Pull Requests, GitHub Actions e deploy no Railway.
+Laboratório para aprender desenvolvimento de software com agentes de IA. O primeiro produto é uma API de tarefas em .NET 10 que permite cadastrar, listar, consultar, concluir e excluir tarefas. O laboratório usa testes automatizados, Pull Requests e GitHub Actions e tem como objetivo publicar a API no Railway.
 
 ## Produto
 
