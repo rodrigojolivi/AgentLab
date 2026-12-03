@@ -1,0 +1,10 @@
+# Fluxo de desenvolvimento
+
+1. **Definir o escopo.** O Orchestrator identifica a feature e os critérios de aceite no [backlog](backlog.md). O Product Owner esclarece lacunas de comportamento. O Tech Lead resolve as decisões técnicas que afetam a execução. Mudanças de escopo seguem para aprovação humana.
+2. **Preparar a branch.** Use a versão atual de `main` como base e crie uma branch exclusiva para a feature. Use, por exemplo, `feat/<identificador>-<descricao>` para uma funcionalidade ou `chore/<identificador>-<descricao>` para uma atividade de manutenção.
+3. **Delegar e executar.** Atribua responsabilidades e caminhos aos agentes. Execute em paralelo as atividades independentes e ordene as que alteram os mesmos arquivos. O Developer implementa o escopo aprovado quando houver código. O DevOps trata as necessidades do [ambiente](environment.md) e da automação.
+4. **Validar e revisar.** Para mudanças de comportamento, o QA verifica os critérios de aceite e registra o resultado esperado e o observado. O Reviewer inspeciona o diff e aponta falhas, regressões e lacunas de validação. QA e Reviewer atuam separadamente do Developer. Para alterações documentais, revise os documentos, a consistência e os links. Corrija os problemas materiais e valide novamente as partes afetadas.
+5. **Publicar a proposta.** Confira o diff e faça commits na branch da feature com Conventional Commits, como `docs: update task acceptance criteria`. Faça push e abra um Pull Request para `main` quando autorizado pelo escopo da atividade. Inclua o objetivo, a referência da feature, as verificações realizadas e as pendências.
+6. **Aguardar decisão humana.** O merge exige aprovação humana. Se a mudança incluir publicação no Railway, documente o procedimento e as verificações previstas. Um deploy manual exige autorização explícita.
+
+Os requisitos do [produto](product.md) e as [regras de negócio](business-rules.md) orientam a implementação e a validação. Registre verificações pendentes no Pull Request com o motivo e o impacto.
