@@ -1,10 +1,10 @@
 # ADR 0001 — Organizar a API de tarefas por operação
 
-**Status** — Proposta, em revisão na [issue #8](https://github.com/rodrigojolivi/Olivitec.AgentLab/issues/8). A refatoração começa após aprovação humana da decisão.
+**Status** — Aceita. A decisão foi aprovada com o merge do [PR #9](https://github.com/rodrigojolivi/Olivitec.AgentLab/pull/9) para a [issue #8](https://github.com/rodrigojolivi/Olivitec.AgentLab/issues/8).
 
 ## Contexto
 
-A Minimal API .NET 10 define as cinco operações de tarefas e o endpoint de saúde em `Program.cs`. As operações compartilham o mesmo `TaskStore` em memória e usam `TaskItem` como representação de uma tarefa nas respostas que a incluem. À medida que uma operação ganha validações ou contratos próprios, reuni-los com seu endpoint facilita localizar e revisar o comportamento correspondente.
+Antes da refatoração, a Minimal API .NET 10 definia as cinco operações de tarefas e o endpoint de saúde em `Program.cs`. As operações compartilham o mesmo `TaskStore` em memória e usam `TaskItem` como representação de uma tarefa nas respostas que a incluem. À medida que uma operação ganha validações ou contratos próprios, reuni-los com seu endpoint facilita localizar e revisar o comportamento correspondente.
 
 ## Alternativas avaliadas
 
@@ -14,7 +14,7 @@ A Minimal API .NET 10 define as cinco operações de tarefas e o endpoint de sa�
 | Organizar por operação no projeto atual | Reúne registro da rota, handler e contratos específicos da operação. Mantém um único projeto de API e o compartilhamento direto dos tipos em memória. A separação depende das pastas e dos namespaces, pois o compilador permite referências entre elas. |
 | Separar camadas em projetos | Permite impor fronteiras de dependência pelo compilador e isolar componentes que tenham motivos para evoluir separadamente. Para as cinco operações atuais, acrescenta projetos e referências e pode distribuir uma mudança simples entre várias camadas. |
 
-## Decisão proposta
+## Decisão
 
 Organizar cada operação em uma pasta própria dentro de `Olivitec.AgentLab.Api.csproj`. Cada classe de endpoint registra sua rota e contém o handler. O cadastro também mantém localmente `CreateTaskRequest`, usado apenas por essa operação.
 
@@ -58,4 +58,4 @@ dotnet test Olivitec.AgentLab.slnx --configuration Release --no-build
 bash tests/postman/run.sh
 ```
 
-Os contratos de tarefas estão descritos no [backlog](../backlog.md) e nas [regras de negócio](../business-rules.md). A implementação seguirá o [fluxo de desenvolvimento](../workflow.md) após aprovação.
+Os contratos de tarefas estão descritos no [backlog](../backlog.md) e nas [regras de negócio](../business-rules.md). A implementação segue o [fluxo de desenvolvimento](../workflow.md).

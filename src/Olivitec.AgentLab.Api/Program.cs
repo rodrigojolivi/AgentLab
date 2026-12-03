@@ -1,34 +1,21 @@
-using Olivitec.AgentLab.Api;
+using Olivitec.AgentLab.Api.Features.Health;
+using Olivitec.AgentLab.Api.Features.Tasks;
+using Olivitec.AgentLab.Api.Features.Tasks.Complete;
+using Olivitec.AgentLab.Api.Features.Tasks.Create;
+using Olivitec.AgentLab.Api.Features.Tasks.Delete;
+using Olivitec.AgentLab.Api.Features.Tasks.GetById;
+using Olivitec.AgentLab.Api.Features.Tasks.List;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddSingleton<TaskStore>();
 var app = builder.Build();
 
-app.MapGet("/health", () => TypedResults.Ok(new { status = "ok" }));
-app.MapPost("/tasks", (CreateTaskRequest? request, TaskStore store) =>
-{
-    if (string.IsNullOrWhiteSpace(request?.Title))
-    {
-        return Results.BadRequest();
-    }
-
-    var task = store.Create(request.Title.Trim());
-    return Results.Created($"/tasks/{task.Id}", task);
-});
-
-app.MapGet("/tasks", (TaskStore store) => TypedResults.Ok(store.List()));
-app.MapGet("/tasks/{id:long}", (long id, TaskStore store) =>
-{
-    var task = store.Find(id);
-    return task is null ? Results.NotFound() : Results.Ok(task);
-});
-app.MapPatch("/tasks/{id:long}/complete", (long id, TaskStore store) =>
-{
-    var task = store.Complete(id);
-    return task is null ? Results.NotFound() : Results.Ok(task);
-});
-app.MapDelete("/tasks/{id:long}", (long id, TaskStore store) =>
-    store.Delete(id) ? Results.NoContent() : Results.NotFound());
+HealthEndpoint.Map(app);
+CreateTaskEndpoint.Map(app);
+ListTasksEndpoint.Map(app);
+GetTaskByIdEndpoint.Map(app);
+CompleteTaskEndpoint.Map(app);
+DeleteTaskEndpoint.Map(app);
 
 app.Run();
 
