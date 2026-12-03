@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Olivitec.AgentLab.Api/Olivitec.AgentLab.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Olivitec.AgentLab.Api.Tests/Olivitec.AgentLab.Api.Tests.csproj" />
+  </Folder>
+</Solution>
