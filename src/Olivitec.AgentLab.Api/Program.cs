@@ -16,6 +16,20 @@ app.MapPost("/tasks", (CreateTaskRequest? request, TaskStore store) =>
     return Results.Created($"/tasks/{task.Id}", task);
 });
 
+app.MapGet("/tasks", (TaskStore store) => TypedResults.Ok(store.List()));
+app.MapGet("/tasks/{id:long}", (long id, TaskStore store) =>
+{
+    var task = store.Find(id);
+    return task is null ? Results.NotFound() : Results.Ok(task);
+});
+app.MapPatch("/tasks/{id:long}/complete", (long id, TaskStore store) =>
+{
+    var task = store.Complete(id);
+    return task is null ? Results.NotFound() : Results.Ok(task);
+});
+app.MapDelete("/tasks/{id:long}", (long id, TaskStore store) =>
+    store.Delete(id) ? Results.NoContent() : Results.NotFound());
+
 app.Run();
 
 public partial class Program { }
