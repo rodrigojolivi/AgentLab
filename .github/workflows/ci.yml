@@ -26,13 +26,13 @@ jobs:
           dotnet-version: '10.0.x'
 
       - name: Restore
-        run: dotnet restore Olivitec.AgentLab.slnx
+        run: dotnet restore AgentLab.slnx
 
       - name: Build
-        run: dotnet build Olivitec.AgentLab.slnx --configuration Release --no-restore
+        run: dotnet build AgentLab.slnx --configuration Release --no-restore
 
       - name: Test
-        run: dotnet test Olivitec.AgentLab.slnx --configuration Release --no-build
+        run: dotnet test AgentLab.slnx --configuration Release --no-build
 
       - name: Set up Node.js
         uses: actions/setup-node@v6

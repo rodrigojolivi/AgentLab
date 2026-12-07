@@ -27,9 +27,9 @@ Para mudanças na API, execute os testes xUnit e a [coleção Postman](../../../
 Na raiz do repositório, execute:
 
 ```bash
-dotnet restore Olivitec.AgentLab.slnx
-dotnet build Olivitec.AgentLab.slnx --configuration Release --no-restore
-dotnet test Olivitec.AgentLab.slnx --configuration Release --no-build
+dotnet restore AgentLab.slnx
+dotnet build AgentLab.slnx --configuration Release --no-restore
+dotnet test AgentLab.slnx --configuration Release --no-build
 bash tests/postman/run.sh
 ```
 

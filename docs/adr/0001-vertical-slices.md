@@ -52,9 +52,9 @@ Manter as restrições `{id:long}` no roteamento. O `TaskStore` permanece compar
 3. Conferir no GitHub Actions a passagem dos testes xUnit e da coleção existente no Pull Request da futura refatoração. Usar os contratos da tabela e o diff para verificar que o movimento do código preservou as rotas e a semântica do armazenamento.
 
 ```bash
-dotnet restore Olivitec.AgentLab.slnx
-dotnet build Olivitec.AgentLab.slnx --configuration Release --no-restore
-dotnet test Olivitec.AgentLab.slnx --configuration Release --no-build
+dotnet restore AgentLab.slnx
+dotnet build AgentLab.slnx --configuration Release --no-restore
+dotnet test AgentLab.slnx --configuration Release --no-build
 bash tests/postman/run.sh
 ```
 
