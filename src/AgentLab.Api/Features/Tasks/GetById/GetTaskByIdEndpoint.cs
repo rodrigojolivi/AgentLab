@@ -1,4 +1,4 @@
-namespace Olivitec.AgentLab.Api.Features.Tasks.GetById;
+namespace AgentLab.Api.Features.Tasks.GetById;
 
 internal static class GetTaskByIdEndpoint
 {

@@ -1,4 +1,4 @@
-namespace Olivitec.AgentLab.Api.Features.Health;
+namespace AgentLab.Api.Features.Health;
 
 internal static class HealthEndpoint
 {

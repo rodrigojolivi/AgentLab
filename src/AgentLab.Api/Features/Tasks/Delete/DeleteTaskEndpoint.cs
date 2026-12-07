@@ -1,4 +1,4 @@
-namespace Olivitec.AgentLab.Api.Features.Tasks.Delete;
+namespace AgentLab.Api.Features.Tasks.Delete;
 
 internal static class DeleteTaskEndpoint
 {

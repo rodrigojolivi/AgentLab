@@ -1,6 +1,6 @@
 # Ambiente de desenvolvimento
 
-O projeto usa o SDK .NET 10, Git, GitHub CLI e NuGet. No Codex Cloud, mantenha o checkout e a instalação do SDK em diretórios separados. O exemplo usa `/workspace/Olivitec.AgentLab` para o checkout, `/workspace/.dotnet` para o SDK e `/workspace/.dotnet-state` para dados e caches.
+O projeto usa o SDK .NET 10, Git, GitHub CLI e NuGet. No Codex Cloud, mantenha o checkout e a instalação do SDK em diretórios separados. O exemplo usa `/workspace/AgentLab` para o checkout, `/workspace/.dotnet` para o SDK e `/workspace/.dotnet-state` para dados e caches.
 
 ## Instalação do SDK .NET 10
 
@@ -55,7 +55,7 @@ Na validação do ambiente, o rastreamento de sistema mostrou que o runtime tent
 
 ## Setup reutilizável no Codex Cloud
 
-1. Configure um ambiente reutilizável com acesso ao repositório `rodrigojolivi/Olivitec.AgentLab`. Disponibilize um checkout gravável para o usuário da tarefa.
+1. Configure um ambiente reutilizável com acesso ao repositório `rodrigojolivi/Olivitec.AgentLab`. Disponibilize um checkout gravável para o usuário da tarefa. Para usar o caminho dos exemplos, clone com `git clone https://github.com/rodrigojolivi/Olivitec.AgentLab.git /workspace/AgentLab`. Se o checkout já estiver em outra pasta, ajuste `repo_dir` no bloco de validação.
 2. Provisione o SDK fora do checkout com o procedimento de instalação. No início de cada instância, aplique o bloco de variáveis e crie um diretório privado para `XDG_RUNTIME_DIR`. Propague as variáveis ao processo da tarefa.
 3. Disponibilize acesso HTTPS ao GitHub, ao catálogo e ao endereço de download do SDK da Microsoft e ao NuGet. Use a conexão do GitHub gerenciada pelo Codex para autenticar o acesso ao repositório.
 4. Publique a configuração e abra uma nova sessão a partir dela para executar a validação abaixo.
@@ -69,7 +69,7 @@ Com as variáveis de ambiente carregadas, confira Git, GitHub CLI, checkout e SD
 ```bash
 (
   set -euo pipefail
-  repo_dir=/workspace/Olivitec.AgentLab
+  repo_dir=/workspace/AgentLab
   git --version
   gh --version
   gh auth status

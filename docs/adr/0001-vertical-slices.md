@@ -16,9 +16,9 @@ Antes da refatoração, a Minimal API .NET 10 definia as cinco operações de ta
 
 ## Decisão
 
-Organizar cada operação em uma pasta própria dentro de `Olivitec.AgentLab.Api.csproj`. Cada classe de endpoint registra sua rota e contém o handler. O cadastro também mantém localmente `CreateTaskRequest`, usado apenas por essa operação.
+Organizar cada operação em uma pasta própria dentro de `AgentLab.Api.csproj`. Cada classe de endpoint registra sua rota e contém o handler. O cadastro também mantém localmente `CreateTaskRequest`, usado apenas por essa operação.
 
-| Pasta em `src/Olivitec.AgentLab.Api/` | Responsabilidade |
+| Pasta em `src/AgentLab.Api/` | Responsabilidade |
 | --- | --- |
 | `Features/Tasks/Create` | `CreateTaskEndpoint` e `CreateTaskRequest` para `POST /tasks`. |
 | `Features/Tasks/List` | `ListTasksEndpoint` para `GET /tasks`. |

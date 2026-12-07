@@ -1,6 +1,6 @@
 ---
 name: orchestrator
-description: Coordena uma feature ou etapa do Olivitec.AgentLab, delega atividades entre agentes e consolida as entregas e verificações.
+description: Coordena uma feature ou etapa do AgentLab, delega atividades entre agentes e consolida as entregas e verificações.
 ---
 
 # Orchestrator

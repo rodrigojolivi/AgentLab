@@ -1,4 +1,4 @@
-namespace Olivitec.AgentLab.Api.Features.Tasks.Create;
+namespace AgentLab.Api.Features.Tasks.Create;
 
 internal static class CreateTaskEndpoint
 {

@@ -1,6 +1,6 @@
 ---
 name: qa
-description: Valida de forma independente os critérios de aceite de uma mudança do Olivitec.AgentLab e registra evidências e defeitos.
+description: Valida de forma independente os critérios de aceite de uma mudança do AgentLab e registra evidências e defeitos.
 ---
 
 # QA

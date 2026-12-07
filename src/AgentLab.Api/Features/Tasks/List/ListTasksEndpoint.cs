@@ -1,4 +1,4 @@
-namespace Olivitec.AgentLab.Api.Features.Tasks.List;
+namespace AgentLab.Api.Features.Tasks.List;
 
 internal static class ListTasksEndpoint
 {
