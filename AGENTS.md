@@ -1,6 +1,6 @@
-# Guia de agentes do Olivitec.AgentLab
+# Guia de agentes do AgentLab
 
-O Olivitec.AgentLab é um laboratório de desenvolvimento com agentes de IA. A primeira aplicação planejada é uma API de tarefas em .NET 10.
+O AgentLab é um laboratório de desenvolvimento com agentes de IA. A primeira aplicação planejada é uma API de tarefas em .NET 10.
 
 ## Regras do repositório
 

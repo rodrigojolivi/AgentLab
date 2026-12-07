@@ -1,6 +1,6 @@
 ---
 name: developer
-description: Implementa uma feature ou correção aprovada do Olivitec.AgentLab e executa verificações locais antes da revisão independente.
+description: Implementa uma feature ou correção aprovada do AgentLab e executa verificações locais antes da revisão independente.
 ---
 
 # Developer

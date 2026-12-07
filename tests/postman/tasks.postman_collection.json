@@ -1,6 +1,6 @@
 {
   "info": {
-    "name": "Olivitec.AgentLab Tasks API",
+    "name": "AgentLab Tasks API",
     "description": "Execute as requisições na ordem da coleção contra uma instância local recém-iniciada. As duas tarefas de teste são excluídas no fim da execução.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },

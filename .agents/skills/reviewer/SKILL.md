@@ -1,6 +1,6 @@
 ---
 name: reviewer
-description: Revisa de forma independente código e documentação do Olivitec.AgentLab e identifica falhas, inconsistências e lacunas de validação.
+description: Revisa de forma independente código e documentação do AgentLab e identifica falhas, inconsistências e lacunas de validação.
 ---
 
 # Reviewer

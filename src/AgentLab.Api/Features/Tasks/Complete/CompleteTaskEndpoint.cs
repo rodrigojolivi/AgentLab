@@ -1,4 +1,4 @@
-namespace Olivitec.AgentLab.Api.Features.Tasks.Complete;
+namespace AgentLab.Api.Features.Tasks.Complete;
 
 internal static class CompleteTaskEndpoint
 {

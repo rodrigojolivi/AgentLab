@@ -4,7 +4,7 @@ using System.Text.Json;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Xunit;
 
-namespace Olivitec.AgentLab.Api.Tests;
+namespace AgentLab.Api.Tests;
 
 public sealed class ManageTaskEndpointTests
 {

@@ -1,6 +1,6 @@
 ---
 name: product-owner
-description: Define ou esclarece requisitos, regras de negócio, prioridades e critérios de aceite do Olivitec.AgentLab.
+description: Define ou esclarece requisitos, regras de negócio, prioridades e critérios de aceite do AgentLab.
 ---
 
 # Product Owner

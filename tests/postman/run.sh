@@ -4,7 +4,7 @@ set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 
 base_url=http://127.0.0.1:5000
-api_dll=src/Olivitec.AgentLab.Api/bin/Release/net10.0/Olivitec.AgentLab.Api.dll
+api_dll=src/AgentLab.Api/bin/Release/net10.0/AgentLab.Api.dll
 collection=tests/postman/tasks.postman_collection.json
 
 work_dir=$(mktemp -d "${TMPDIR:-/tmp}/agentlab-postman.XXXXXX")

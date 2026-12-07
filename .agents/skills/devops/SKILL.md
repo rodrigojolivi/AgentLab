@@ -1,6 +1,6 @@
 ---
 name: devops
-description: Prepara e valida o ambiente .NET, a integração com GitHub e o CI do Olivitec.AgentLab e documenta a preparação de deploy.
+description: Prepara e valida o ambiente .NET, a integração com GitHub e o CI do AgentLab e documenta a preparação de deploy.
 ---
 
 # DevOps

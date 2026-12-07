@@ -1,6 +1,6 @@
 ---
 name: tech-lead
-description: Define a abordagem técnica e as dependências de uma feature do Olivitec.AgentLab e orienta a divisão do trabalho.
+description: Define a abordagem técnica e as dependências de uma feature do AgentLab e orienta a divisão do trabalho.
 ---
 
 # Tech Lead
